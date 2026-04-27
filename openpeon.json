@@ -1,0 +1,169 @@
+{
+  "cesp_version": "1.0",
+  "name": "gabriel-ultrakill",
+  "display_name": "Gabriel (ULTRAKILL)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Custom"
+  },
+  "language": "en",
+  "categories": {
+    "session.start": {
+      "sounds": [
+        {
+          "file": "sounds/start/machine-i-know-youre-here.mp3",
+          "label": "Machine i know youre here",
+          "sha256": "190ab494a6da064f8694df7a099d536b67e8f6f2a75cdd131117c0b6bcdb9c2e"
+        },
+        {
+          "file": "sounds/start/machine.mp3",
+          "label": "Machine",
+          "sha256": "efc36202047cb5d20df6820fc9cb274c68f60939ac90a264fc86e5206d8339a2"
+        }
+      ]
+    },
+    "task.acknowledge": {
+      "sounds": [
+        {
+          "file": "sounds/acknowledge/choice-is-made.mp3",
+          "label": "Choice is made",
+          "sha256": "78f48b1b1942e8e9ae531772783e857cb897b76e218aa3e00e5b7c3a9c26ab80"
+        },
+        {
+          "file": "sounds/acknowledge/divine-justice.mp3",
+          "label": "Divine justice",
+          "sha256": "49dbb8aa9f7cfe55b85e8e57c04641c9fee504b0bcd01065c1000b7caf0ce779"
+        },
+        {
+          "file": "sounds/acknowledge/gaben-time.mp3",
+          "label": "Gaben time",
+          "sha256": "0d05c91a697541d62b53bc8a498ce4b47c93fc6a8484ba24c0b9e82d2c6233a1"
+        },
+        {
+          "file": "sounds/acknowledge/hand-of-the-father.mp3",
+          "label": "Hand of the father",
+          "sha256": "692c64ca8f610ade5835c4a5d4d3fd172101e42aed9735babe85106437e0107a"
+        },
+        {
+          "file": "sounds/acknowledge/i-see.mp3",
+          "label": "I see",
+          "sha256": "013ce309362120291f4b5b5fb31883eb88cbe16f64009dcc37e969a11148ddd4"
+        },
+        {
+          "file": "sounds/acknowledge/i-will-grind.mp3",
+          "label": "I will grind",
+          "sha256": "4e81a594518a0d58abe03dd79028cf1c73d730f83f1e1efeb05c8233a8c83279"
+        },
+        {
+          "file": "sounds/acknowledge/time-to-think.mp3",
+          "label": "Time to think",
+          "sha256": "e5112846d490e288709692938767105042e50ca29a32b94e8124dded1318f3b2"
+        },
+        {
+          "file": "sounds/acknowledge/until-the-very-sparks.mp3",
+          "label": "Until the very sparks",
+          "sha256": "db62bba40f246964c842c5d37c435e21712916f1ead4de0f6427a79fa1fcc587"
+        }
+      ]
+    },
+    "task.complete": {
+      "sounds": [
+        {
+          "file": "sounds/complete/behold.mp3",
+          "label": "Behold",
+          "sha256": "05c06086077f3c5904b250a53f43c3ad32722e5e45a68c779bf1e47ebd5798bb"
+        },
+        {
+          "file": "sounds/complete/enough.mp3",
+          "label": "Enough",
+          "sha256": "ce35706f0bad7b4b6026baba0eb57c7d8e00d8f24a893bc3f62d8a14e6c75038"
+        },
+        {
+          "file": "sounds/complete/such-relief.mp3",
+          "label": "Such relief",
+          "sha256": "6a6d145338587a85b45b37f0fb5c2eb23e2fe26a5d20fcf4177431961558a5aa"
+        }
+      ]
+    },
+    "task.error": {
+      "sounds": [
+        {
+          "file": "sounds/error/beaten-by.mp3",
+          "label": "Beaten by",
+          "sha256": "e3f27ea0ebf39196adedf3e0bd4d8715b1d2ac459d9aab3ca9666fa43003d2de"
+        },
+        {
+          "file": "sounds/error/big-ouch.mp3",
+          "label": "Big ouch",
+          "sha256": "acd52627f6d1e23fd4bb7db3ac4b2796696d954f166d1733e41e2374f0feb7f4"
+        },
+        {
+          "file": "sounds/error/how-can-this-be.mp3",
+          "label": "How can this be",
+          "sha256": "339cf0be8515b1eb6b9046f4302a45c7b9106c5922b47ea97e0eff1231fe372a"
+        },
+        {
+          "file": "sounds/error/insignificant.mp3",
+          "label": "Insignificant",
+          "sha256": "3a122ad527d92a0c8b9dc7728df2925cf75f80555c73ffc10d1be35c5783ed5e",
+          "weight": 0.2
+        },
+        {
+          "file": "sounds/error/right-my-wrong.mp3",
+          "label": "Right my wrong",
+          "sha256": "748e2a09ff1aa43edf449349653124ea7a99d3f1017864de53c01e11a2488281"
+        },
+        {
+          "file": "sounds/error/what.mp3",
+          "label": "What",
+          "sha256": "ace9521c57c7f1e0f4f7b9315ae22c05d91e8de7231ccef8a34b950fefbb0e19"
+        }
+      ]
+    },
+    "input.required": {
+      "sounds": [
+        {
+          "file": "sounds/input/await.mp3",
+          "label": "Await",
+          "sha256": "9bae8cd6024f24cc597304853fb6de2d251084771609e9f42297adc760523339"
+        },
+        {
+          "file": "sounds/input/come-to-me.mp3",
+          "label": "Come to me",
+          "sha256": "4f793aaf2cf4205b0442472c774c6707c67688163b67fd04910b4ce64a9a0c9b"
+        },
+        {
+          "file": "sounds/input/what-is-this.mp3",
+          "label": "What is this",
+          "sha256": "59a607aed71d6d997cb20f4a447c7c9b66eafa2c1ee73ba42c9073cd4ae8cf25"
+        }
+      ]
+    },
+    "resource.limit": {
+      "sounds": [
+        {
+          "file": "sounds/limit/layers.mp3",
+          "label": "Layers",
+          "sha256": "29205f8251b03afe67d24ccc9281a75adf1a1eecdd5b383f04b81cf45eeb7e3b"
+        },
+        {
+          "file": "sounds/limit/taken-everything.mp3",
+          "label": "Taken everything",
+          "sha256": "98549b7a07badf2af9cc23f7a646afc31b24e337ea1a74e4d243d1a90783c351"
+        },
+        {
+          "file": "sounds/limit/will-of-god.mp3",
+          "label": "Will of god",
+          "sha256": "87ccb0ac18bfdd65c879089ca6abc55ac22dab933d47a7fb6831cc896389aec1"
+        }
+      ]
+    }
+  },
+  "description": "Gabriel voice lines from ULTRAKILL for OpenPeon/CESP.",
+  "homepage": "https://github.com/thomasgl/openpeon-gabriel-ultrakill",
+  "tags": [
+    "gaming",
+    "ultrakill",
+    "gabriel"
+  ]
+}
